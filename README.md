@@ -1,6 +1,6 @@
 # Thiago Kerber
 
-**Desenvolvedor Full Stack** · Canoas, RS, Brasil  
+**Desenvolvedor Full Stack** · Itajai, SC, Brasil  
 Bacharel em **Desenvolvimento Full Stack** · Formado há **~8 meses** · Foco em produtos web com **JavaScript**, **TypeScript**, **React** e **Node.js**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Thiago_Kerber-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiagokerber/)

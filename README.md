@@ -1,7 +1,7 @@
 # Thiago Kerber
 
-**Desenvolvedor Full Stack** · Itajai, SC, Brasil  
-Bacharel em **Desenvolvimento Full Stack** · Formado há **~8 meses** · Foco em produtos web com **JavaScript**, **TypeScript**, **React** e **Node.js**
+**Desenvolvedor Full Stack** · Canoas, RS, Brasil  
+Bacharel em **Desenvolvimento Full Stack** · Formado há **~12 meses** · Foco em produtos web com **JavaScript**, **TypeScript**, **React** e **Node.js**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Thiago_Kerber-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiagokerber/)
 [![GitHub](https://img.shields.io/badge/GitHub-thiagokerbeer-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thiagokerbeer)
@@ -10,7 +10,7 @@ Bacharel em **Desenvolvimento Full Stack** · Formado há **~8 meses** · Foco e
 
 ### Em uma linha (para quem está recrutando)
 
-Desenvolvedor júnior com base em **full stack**, entregando **interfaces em React/TypeScript**, **APIs e integrações em Node.js** e **deploy** (vários projetos na **Vercel**). Busco time com boas práticas, revisão de código e espaço para evoluir.
+Desenvolvedor com base em **full stack**, entregando **interfaces em React/TypeScript**, **APIs e integrações em Node.js** e **deploy** (vários projetos na **Vercel**). Busco time com boas práticas, revisão de código e espaço para evoluir.
 
 ---
 

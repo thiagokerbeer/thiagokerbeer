@@ -54,5 +54,5 @@ Desenvolvedor com base em **full stack**, entregando **interfaces em React/TypeS
 
 ### O que combina comigo
 
-- Oportunidades **júnior** ou **estágio** em **desenvolvimento web full stack** (remoto ou híbrido na região metropolitana, conforme a vaga).
+- Oportunidades **Pleno** ou **Senior** em **desenvolvimento web full stack** (remoto ou híbrido na região metropolitana, conforme a vaga).
 - Times que valorizem **documentação**, **padrões de código** e **feedback** em pull requests.
